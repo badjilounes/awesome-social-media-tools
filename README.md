@@ -29,6 +29,7 @@ Links were HTTP-checked on 2026-12-22. Pricing, platform support, and API access
 - [Later](https://later.com) - Visual-first planner, especially strong for Instagram and TikTok calendars. `Commercial, free tier`
 - [Hypefury](https://hypefury.com) - X-focused scheduling, threads, and auto-retweet/recycling features. `Commercial`
 - [Blotato](https://www.blotato.com) - Hosted tool for turning one piece of content into posts for many platforms. `Commercial`
+- [Sofia](https://www.sofia-post.com/en/ai-agents) - Social teams can reuse images, schedule posts and review engagement from an MCP client. `Commercial, free tier`
 
 ## Analytics & Listening
 
